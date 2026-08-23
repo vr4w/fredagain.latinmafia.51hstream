@@ -56,7 +56,7 @@ function render(chapters, query) {
   ).join("");
 }
 
-fetch("timeline.md")
+fetch("timeline.txt")
   .then((response) => {
     if (!response.ok) throw new Error("Timeline unavailable");
     return response.text();
