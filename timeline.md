@@ -47,7 +47,7 @@ First unknown beat.
 
 
 ## 00:06:50
-### Unknown ID - Rumba-style beat
+### Unknown ID - Working Title: "Parece Bien"
 
 
 Playing with drums, arranging and adding sounds.
@@ -199,10 +199,13 @@ over the harp sounds.
 
 
 ## 04:58:25 - 05:06:20
-### Unknown Beat
+### Unknown ID - Working Title: "SIDE BY SIDE"
 
 
 Fred playing around with the idea.
+
+
+Reference video: [YouTube](https://www.youtube.com/watch?v=M9DZ3ZEhfOA)
 
 
 ---
@@ -449,7 +452,7 @@ Reworked / remixed for the album by Fred.
 
 
 ## 10:07:00
-### benjy chord
+### Benji chord
 
 
 Working on the track.
@@ -459,7 +462,7 @@ Working on the track.
 
 
 ## 10:27:00
-### benjy chord
+### Benji chord
 
 
 Still working on it.
@@ -1894,7 +1897,7 @@ possibly a snare or hi-hat.
 Fred decides to switch:
 
 
-Mabe ↔ benjy chord
+Mabe ↔ Benji chord
 
 
 for the final tracklist arrangement.
@@ -1922,7 +1925,7 @@ onto his mattress.
 Fred explains the final decisions.
 
 
-Mabe and benjy chord switch places.
+Mabe and Benji chord switch places.
 
 
 PAL PAL does not fit the album
