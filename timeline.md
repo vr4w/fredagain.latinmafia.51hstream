@@ -268,7 +268,7 @@ Adding vocals and rearranging parts.
 
 
 ## 06:53:30 - 06:57:40
-### Unknown ID
+### Unknown ID - Working Title: "Si tú quieres, yo te puedo ver"
 
 
 ---
@@ -801,7 +801,7 @@ while joking around.
 
 
 ## 24:23:10 - 24:27:00
-### Unknown ID - Drum session
+### Unknown ID - Working Title: "Drums/Guitar Song"
 
 
 It's friggin' drums time now.
@@ -811,7 +811,7 @@ It's friggin' drums time now.
 
 
 ## 24:36:30
-### Unknown ID
+### Unknown ID - Working Title: "Drums/Guitar Song"
 
 
 Adding guitar to the drum session.
@@ -821,7 +821,7 @@ Adding guitar to the drum session.
 
 
 ## 25:01:20
-### Unknown ID
+### Unknown ID - Working Title: "Drums/Guitar Song"
 
 
 Mikey re-listening to the unknown drums/guitar track.
@@ -850,7 +850,7 @@ Rearrangement by Mikey and Fred.
 
 
 ## 25:27:00
-### Unknown ID
+### Unknown ID - Working Title: "Probablemente"
 
 
 Fred showing something to Benji.
@@ -863,7 +863,7 @@ Fred showing something to Benji.
 
 
 ## 25:28:10 - 25:31:00
-### Unknown drums/guitar track
+### Unknown ID - Working Title: "Drums/Guitar Song"
 
 
 Camera shows the full tracklist
@@ -1116,7 +1116,7 @@ Everyone vibing.
 
 
 ## 28:12:50
-### Unknown drums & guitar song
+### Unknown ID - Working Title: "Drums/Guitar Song"
 
 
 Fred playing with the track again.
